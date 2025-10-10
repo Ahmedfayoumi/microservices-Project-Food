@@ -36,7 +36,7 @@ public class OrderService {
 
     public ResponseTemplateVO getOrderWithCustomerByOrderId(Long orderId) {
         Order order = this.getOrderById(orderId);
-        Customer customer = this.restTemplate.getForObject("http://localhost:9002/customers/" + order.getCustomer_id(), Customer.class);
+        Customer customer = this.restTemplate.getForObject("http://localhost:9002/customers/id/" + order.getCustomer_id(), Customer.class);
         ResponseTemplateVO vo = new ResponseTemplateVO();
         vo.setOrder(order);
         vo.setCustomer(customer);
