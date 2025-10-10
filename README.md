@@ -9,6 +9,8 @@ It includes multiple services, an API gateway, and a service registry for servic
 - **catalogservice** → Manages product/catalog data.
 - **customerservice** → Manages customer data.
 - **orderservice** → Handles order management.
+- **kitchenservice** → Manages the kitchen
+- **paymentservice** → Manages the Payment for customer 
 - **cloud-gateway** → Central API gateway that routes requests to services.
 - **service-registry** → Eureka Server for service registration and discovery.
 
