@@ -21,6 +21,14 @@ spring:
                uri: lb://ORDER-SERVICE
                predicates:
                  - Path=/orders/**
+             - id: KITCHEN-SERVICE
+               uri: lb://KITCHEN-SERVICE
+               predicates:
+                 - Path=/kitchens/**
+             - id: PAYMENT-SERVICE
+               uri: lb://PAYMENT-SERVICE
+               predicates:
+                 - Path=/payments/**
                  
 eureka:
   client:

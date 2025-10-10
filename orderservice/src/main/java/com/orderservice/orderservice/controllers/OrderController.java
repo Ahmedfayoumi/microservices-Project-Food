@@ -31,13 +31,13 @@ public class OrderController {
         return new ResponseEntity(orders, HttpStatus.OK);
     }
 
-    /*
-    @GetMapping("/{id}")
+    
+    @GetMapping("/id/{id}")
     public ResponseEntity<Order> getOrderById(@PathVariable Long id) {
         Order retrievedOrder = this.orderService.getOrderById(id);
         return new ResponseEntity<>(retrievedOrder, HttpStatus.OK);
     }
-     */
+     
     @GetMapping("/{id}")
     public ResponseEntity<ResponseTemplateVO> getOrderWithCustomerByOrderId(@PathVariable("id") Long orderId) {
         ResponseTemplateVO vo = this.orderService.getOrderWithCustomerByOrderId(orderId);
